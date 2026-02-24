@@ -10,6 +10,7 @@ connectDB();
 
 // CORS — allow Vercel frontend + localhost for development
 const allowedOrigins = [
+  'https://sumit-rathod-medicodio-project.vercel.app',
   process.env.FRONTEND_URL,
   'http://localhost:5173',
   'http://localhost:3000',
